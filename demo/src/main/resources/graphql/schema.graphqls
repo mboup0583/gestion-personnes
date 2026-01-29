@@ -1,0 +1,14 @@
+type Query {
+    personnes: [Personne!]!
+    personne(id: ID!): Personne
+    personnesParNom(nom: String!): [Personne!]!
+}
+
+type Personne {
+    id: ID!
+    nom: String!
+    prenom: String!
+    dateNaissance: String
+    adresse: String
+    telephone: String
+}
